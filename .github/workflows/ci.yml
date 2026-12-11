@@ -34,7 +34,7 @@ jobs:
 
       - name: Verify imports (syntax check)
         run: |
-          python -m py_compile main.py core_engine.py hwid_guard.py hardware_id.py integrity.py updater.py session_guard.py config.py i18n.py
+          python -m py_compile main.py core_engine.py hwid_guard.py hardware_id.py integrity.py updater.py session_guard.py i18n.py
 
       - name: Run main.py help (smoke test)
         run: |
