@@ -19,6 +19,7 @@ ENV/
 .env
 .env.*
 config.py
+config.local.py
 *.key
 *.pem
 service_role*
@@ -47,7 +48,6 @@ check_tools.py
 
 # ── Dynamic modules (uploaded via dashboard, not Git) ─
 core_engine.py
-session_guard.py
 tools_bootstrap.py
 distro_profile.py
 installer.py
